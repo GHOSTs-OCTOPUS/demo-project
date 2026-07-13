@@ -1,0 +1,28 @@
+:root {
+  --primary: #d9a02c;
+  --primary-dark: #c58f20;
+
+  --heading: #161616;
+  --text: #707070;
+
+  --white: #ffffff;
+
+  --bg: #f5f2ed;
+
+  --card: #ffffff;
+
+  --footer: #0f172a;
+
+  --border: #ececec;
+
+  --shadow:
+    0 10px 35px rgba(0, 0, 0, 0.05);
+
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+
+  --container: 1280px;
+
+  --transition: 0.3s ease;
+}

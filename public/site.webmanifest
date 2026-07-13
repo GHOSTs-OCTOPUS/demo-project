@@ -1,0 +1,14 @@
+{
+  "name": "Vikas Kole Portfolio",
+  "short_name": "Vikas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f2ed",
+  "theme_color": "#d9a02c",
+  "icons": [
+    {
+      "src": "/public/og-image.png",
+      "sizes": "64x64"
+    }
+  ]
+}
